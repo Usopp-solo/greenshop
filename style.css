@@ -1,0 +1,131 @@
+* {
+   
+    box-sizing: border-box;
+}
+.section1 h1 {
+    color: rgb(10, 151, 10);
+    font-size: 20px;
+    margin-left: 50px;
+}
+.section1 ul  {
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    margin-top: -30px;
+    list-style: none;
+    margin-right: 20px;
+}
+.nav-icons img {
+    width: 20px;
+}
+.nav-icons {
+     display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: 1300px;
+    margin-top: -35px;
+}
+.content1 h1 {
+    font-size: 75px;
+}
+.content1 {
+    margin-top: 80px;
+    margin-left: 45px;
+}
+.content1 span {
+    color: rgb(53, 160, 53);
+}
+.section3 ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    margin-top: -20px;
+}
+.content2  {
+   display: grid;
+   gap: 50px;
+   grid-template-columns: repeat(3,1fr);
+}
+.content2 img {
+    width: 300px;
+}
+.div100 button {
+    width: 40px;
+    height: 40px;
+    
+}
+.div100 button:hover {
+    background-color: rgb(80, 184, 51);
+}
+.div100 {
+    margin-left: 1200px;
+    margin-top: 100px;
+}
+
+.content10 {
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    margin-left: 150px;
+}
+.content1000 {
+    margin-left: 150px;
+    
+}
+
+
+.mobile-menu {
+    right: -100%;
+    position: fixed;
+    top: 100px;
+    width: 250px;
+    height: 200px;
+    background-color: white;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.3);
+    z-index: 100;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#menu-toggle:checked~.mobile-menu {
+    right: 0;
+}
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    width: 65px;
+    height: 70px;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 100;
+    margin-left: 1550px;
+    margin-top: -50px;
+}
+.burger span {
+    height: 3px;
+    background-color: black;
+}
+/* Анимация крестик */
+
+
+#menu-toggle:checked + .burger span:nth-child(1) {
+    transform: rotate(45deg) translate(10px);
+}
+#menu-toggle:checked + .burger span:nth-child(2) {
+    opacity: 0;
+}
+#menu-toggle:checked + .burger span:nth-child(3) {
+    transform: rotate(-45deg) translate(10px);
+}
+
+@media (max-width: 768px) {
+    .burger {
+        display: flex;
+    }
+}
+
+
+
